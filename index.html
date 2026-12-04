@@ -131,7 +131,7 @@ body.dark .datecell.sel.activity-low .dot{background:#f6a1a0}
 /* Home header keeps its copy and live sky side by side on narrow screens. */
 @media(max-width:680px){
 .home-pagehead{display:grid;grid-template-columns:minmax(0,1fr) minmax(94px,112px);align-items:center;gap:8px;min-height:112px}
-.home-pagehead .home-head-copy{width:auto;flex:none;min-width:0}
+.pagehead.home-pagehead>.home-head-copy{width:auto;flex:none;min-width:0}
 .home-pagehead .home-head-copy h1{font-size:clamp(18px,5.2vw,22px);line-height:1.22;word-break:keep-all;overflow-wrap:normal}
 .home-pagehead .home-head-copy p{font-size:10px;line-height:1.5;word-break:keep-all;overflow-wrap:normal}
 .home-head-aside{width:auto;gap:6px}
