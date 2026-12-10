@@ -188,6 +188,11 @@ body.dark .vital-spark .wave-runner{stroke:#e36d8d}
 @keyframes home-girl-hair{from{transform:rotate(-8deg)}to{transform:rotate(9deg)}}
 @keyframes home-girl-shadow{from{transform:scaleX(.84);opacity:.45}to{transform:scaleX(1.08);opacity:.72}}
 @media(prefers-reduced-motion:reduce){.home-running-girl *,.home-running-girl{animation:none!important}}
+
+/* Match the home intro-to-banner gap to the page's top inset. */
+.home-pagehead{min-height:0;margin-bottom:32px}
+@media(max-width:1050px){.home-pagehead{margin-bottom:26px}}
+@media(max-width:680px){.home-pagehead{min-height:0;margin-bottom:21px}}
 </style>
 </head>
 <body><div class="shell">
