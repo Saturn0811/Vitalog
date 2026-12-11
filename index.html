@@ -45,10 +45,10 @@
 .activity-figure{position:absolute;right:6px;bottom:0;width:72px;height:62px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;pointer-events:none;opacity:.82}
 .activity-figure svg{display:block;width:100%;height:100%;overflow:visible}
 .walker-scene{width:76px;height:62px;right:1px}
-.walker-sprite{animation:walk-travel 2.8s ease-in-out infinite}
-.walker-arm,.walker-leg{transform-box:fill-box;transform-origin:center}
-.walker-arm-a,.walker-leg-a{animation:walk-swing .38s ease-in-out infinite alternate}
-.walker-arm-b,.walker-leg-b{animation:walk-swing .38s ease-in-out infinite alternate-reverse}
+.walker-sprite{transform-origin:39px 55px;animation:walk-bob .72s ease-in-out infinite}
+.walker-arm,.walker-leg{transform-box:view-box}
+.walker-arm-a{transform-origin:35px 22px;animation:walk-limb .72s ease-in-out infinite}.walker-leg-b{transform-origin:45px 34px;animation:walk-limb .72s ease-in-out infinite}
+.walker-arm-b{transform-origin:44px 22px;animation:walk-limb .72s ease-in-out infinite reverse}.walker-leg-a{transform-origin:40px 34px;animation:walk-limb .72s ease-in-out infinite reverse}
 .drinker-scene{width:70px;height:61px;right:4px}
 .drinker-arm{transform-box:view-box;transform-origin:44px 37px;animation:drink-lift 2.2s ease-in-out infinite}
 .drink-cup{transform-box:view-box;transform-origin:49px 22px;animation:cup-tip 2.2s ease-in-out infinite}
@@ -71,8 +71,8 @@
 @keyframes heartbeat-flow{to{stroke-dashoffset:-280}}
 @keyframes bar-rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes gauge-fill{from{--pct:0}to{--pct:var(--target-pct)}}
-@keyframes walk-travel{0%{opacity:0;transform:translateX(-10px)}10%{opacity:1}90%{opacity:1;transform:translateX(8px)}100%{opacity:0;transform:translateX(12px)}}
-@keyframes walk-swing{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+@keyframes walk-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2px)}}
+@keyframes walk-limb{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}
 @keyframes drink-lift{0%,38%,100%{transform:rotate(0)}55%,77%{transform:rotate(-33deg)}}
 @keyframes cup-tip{0%,38%,100%{transform:rotate(0)}55%,77%{transform:rotate(-12deg)}}
 @keyframes drink-drop{0%,40%,78%,100%{opacity:0;transform:translateY(0)}50%,68%{opacity:1;transform:translateY(-3px)}}
