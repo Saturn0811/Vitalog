@@ -250,6 +250,11 @@ body.dark .vital-spark .wave-runner{stroke:#e36d8d}
 #profilePopover:not([hidden]){transform-origin:top right;animation:profile-drop-in .3s cubic-bezier(.18,.68,.25,1) both}@keyframes profile-drop-in{0%{opacity:0;transform:translateY(-12px) scale(.985)}100%{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes notifications-slide-out{0%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(108%)}}
 @media(prefers-reduced-motion:reduce){#page.home-center-entering,#page.page-rise-entering,#page.notifications-drop-in,#profilePopover:not([hidden]){animation:none!important}}
+
+/* Place the health score directly on the card background at its bottom edge. */
+.home-summary-card{min-height:470px;display:flex;flex-direction:column}
+.home-summary-card .welcome-in{display:flex;flex:1 1 auto;flex-direction:column;align-items:stretch}
+.home-summary-card .report-score{margin-top:auto;align-self:flex-end;padding:0;border-radius:0;background:transparent;text-shadow:none}
 </style>
 </head>
 <body><div class="shell">
